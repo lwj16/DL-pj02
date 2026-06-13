@@ -1,0 +1,27 @@
+# 数据目录
+data/
+codes/data/
+codes/VGG_BatchNorm/data/
+hw3/codes/data/
+
+# 压缩文件
+*.tar.gz
+*.zip
+*.rar
+
+# Python缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 输出目录
+outputs/
+outputs_task1/
+outputs_task2/
+
+# 模型权重
+*.pth
+*.pt
+
+# 日志文件
+*.log
